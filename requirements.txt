@@ -1,0 +1,6 @@
+
+openai-agents
+openai
+python-dotenv
+httpx
+feedparser
